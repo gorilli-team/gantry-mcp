@@ -1,6 +1,6 @@
 {
   "name": "@gorilli/gantry-mcp",
-  "version": "0.0.0",
+  "version": "0.3.0",
   "description": "Production middleware for MCP servers: approval, idempotency, rate limits, audit, timeouts, output limits and annotation enforcement around every tool call.",
   "license": "MIT",
   "type": "module",
